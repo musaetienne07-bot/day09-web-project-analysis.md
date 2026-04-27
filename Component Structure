@@ -1,0 +1,13 @@
+```jsx
+// Button Component Example
+const Button = ({ text, onClick, variant = 'primary' }) => {
+  return (
+    <button 
+      className={`btn btn-${variant}`}
+      onClick={onClick}
+    >
+      {text}
+    </button>
+  );
+};
+```
